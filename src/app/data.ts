@@ -1,7 +1,7 @@
 export const personalInfo = {
   name: "Md Tanweer Anwar",
   title: "Full Stack Engineer",
-  subtitle: "Building scalable, high-performance web applications",
+  subtitle: "Building scalable, high-performance mobile and web applications",
   location: "Kolkata, India",
   email: "tanweer.anwar919@gmail.com",
   phone: "+91 7979099373",
@@ -64,65 +64,142 @@ export const experiences = [
 
 export const projects = [
   {
-    title: "CareerScalar",
-    description: "AI-Powered Resume Optimizer and Job Matching Platform — An AI-powered job board that analyzes resumes, optimizes applications, generates tailored resumes with one click, and matches users with relevant opportunities.",
-    tech: ["FastAPI", "Next.js", "AI/ML", "Python"],
+    title: "FewMinutes",
+    description:
+      "E-Commerce Mobile App — Published cross-platform shopping app on Google Play Store with 4.3-star rating, featuring secure payments, order tracking, and Firebase backend integration.",
+    tech: ["Flutter", "Firebase", "Payments", "Android"],
     featured: true,
+    demoUrl:
+      "https://play.google.com/store/apps/details?id=com.dekorner.dailymart",
   },
   {
-    title: "DefiVault Pro",
-    description: "DeFi Portfolio Management — A web-based decentralized finance tracker with a complex UI for monitoring real-time asset data. Integrates with 1inch APIs to display token values, swap options, and transaction history.",
-    tech: ["React", "Web3", "1inch API", "TypeScript"],
+    title: "CareerScalar",
+    description:
+      "AI-Powered Resume Optimizer and Job Matching Platform — An AI-powered job board that analyzes resumes, optimizes applications, generates tailored resumes with one click, and matches users with relevant opportunities.",
+    tech: ["FastAPI", "Next.js", "AI/ML", "Python"],
     featured: true,
+    demoUrl: "https://careerscalar.com/",
   },
   {
     title: "Recipify",
-    description: "AI-Powered Cooking Assistant — A full-stack application with a Flutter frontend and Django backend that uses a fine-tuned T5 language model to generate personalized cooking recipes in realtime.",
+    description:
+      "AI-Powered Cooking Assistant — A full-stack application with a Flutter frontend and Django backend that uses a fine-tuned T5 language model to generate personalized cooking recipes in realtime.",
     tech: ["Flutter", "Django", "T5 Model", "AI/ML"],
-    featured: false,
+    featured: true,
+    demoUrl:
+      "https://play.google.com/store/apps/details?id=com.dekorner.recipify",
   },
   {
-    title: "Dekorner",
-    description: "E-Commerce Mobile App — Published cross-platform shopping app on Google Play Store with 4.3-star rating, featuring secure payments, order tracking, and Firebase backend integration.",
-    tech: ["Flutter", "Firebase", "Payments", "Android"],
-    featured: false,
+    title: "DefiVault Pro",
+    description:
+      "DeFi Portfolio Management — A web-based decentralized finance tracker with a complex UI for monitoring real-time asset data. Integrates with 1inch APIs to display token values, swap options, and transaction history.",
+    tech: ["React", "Web3", "1inch API", "TypeScript"],
+    featured: true,
+    demoUrl: "https://defi-valult-pro.vercel.app/",
   },
   {
     title: "Football Mojo",
-    description: "Live Football Analytics Platform — A real-time sports analytics dashboard using Flutter and Django, integrating third-party football APIs for live scores, player statistics, and match predictions.",
+    description:
+      "Live Football Analytics Platform — A real-time sports analytics dashboard using Flutter and Django, integrating third-party football APIs for live scores, player statistics, and match predictions.",
     tech: ["Flutter", "Django", "REST APIs", "Analytics"],
     featured: false,
+    demoUrl: "https://play.google.com/store/apps/details?id=com.footballmojo",
   },
 ];
 
 export const skillCategories = [
   {
     name: "Frontend Development",
-    skills: ["JavaScript (ES6+)", "TypeScript", "React.js", "Redux Toolkit", "Next.js", "HTML5", "CSS3", "Tailwind", "Material-UI"],
+    skills: [
+      "JavaScript (ES6+)",
+      "TypeScript",
+      "React.js",
+      "Redux Toolkit",
+      "Next.js",
+      "HTML5",
+      "CSS3",
+      "Tailwind",
+      "Material-UI",
+    ],
   },
   {
     name: "Mobile Development",
-    skills: ["Flutter", "Dart", "React Native", "Firebase", "Push Notifications", "App Store/Play Store Deployment"],
+    skills: [
+      "Flutter",
+      "Dart",
+      "React Native",
+      "Firebase",
+      "Push Notifications",
+      "App Store/Play Store Deployment",
+    ],
   },
   {
     name: "Backend Development",
-    skills: ["Node.js", "NestJS", "Express.js", "Django", "Python", "REST APIs", "GraphQL", "Microservices", "JWT", "OAuth 2.0", "WebSockets"],
+    skills: [
+      "Node.js",
+      "NestJS",
+      "Express.js",
+      "Django",
+      "Python",
+      "REST APIs",
+      "GraphQL",
+      "Microservices",
+      "JWT",
+      "OAuth 2.0",
+      "WebSockets",
+    ],
   },
   {
     name: "Databases",
-    skills: ["PostgreSQL", "MongoDB", "Redis", "MySQL", "Firebase Firestore", "Query Optimization"],
+    skills: [
+      "PostgreSQL",
+      "MongoDB",
+      "Redis",
+      "MySQL",
+      "Firebase Firestore",
+      "Query Optimization",
+    ],
   },
   {
     name: "AI & Machine Learning",
-    skills: ["TensorFlow", "PyTorch", "FastAPI", "Vertex AI", "T5 Fine-Tuning", "EfficientNet", "Transfer Learning", "Model Deployment"],
+    skills: [
+      "TensorFlow",
+      "PyTorch",
+      "FastAPI",
+      "Vertex AI",
+      "T5 Fine-Tuning",
+      "EfficientNet",
+      "Transfer Learning",
+      "Model Deployment",
+    ],
   },
   {
     name: "Cloud & DevOps",
-    skills: ["AWS (EC2, S3, Lambda, RDS)", "GCP (Vertex AI, Cloud Run)", "Docker", "Kubernetes", "GitHub Actions", "Terraform", "CI/CD"],
+    skills: [
+      "AWS (EC2, S3, Lambda, RDS)",
+      "GCP (Vertex AI, Cloud Run)",
+      "Docker",
+      "Kubernetes",
+      "GitHub Actions",
+      "Terraform",
+      "CI/CD",
+    ],
   },
   {
     name: "Testing & Tools",
-    skills: ["Jest", "Cypress", "Postman", "Git", "GitHub", "Webpack", "Vite", "ESLint", "Prettier", "Figma", "Jira"],
+    skills: [
+      "Jest",
+      "Cypress",
+      "Postman",
+      "Git",
+      "GitHub",
+      "Webpack",
+      "Vite",
+      "ESLint",
+      "Prettier",
+      "Figma",
+      "Jira",
+    ],
   },
 ];
 
