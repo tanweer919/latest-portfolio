@@ -10,7 +10,7 @@ const inter = Inter({
 
 export const metadata: Metadata = {
   title: "Md Tanweer Anwar | Full Stack Engineer",
-  description: "Software engineer with 4+ years of experience building scalable, high-performance web applications using React and TypeScript. Specializing in frontend architecture, performance optimization, and AI integration.",
+  description: "Software engineer with 4+ years of experience building scalable, high-performance mobile and web applications using Flutter, React and TypeScript. Specializing in frontend architecture, performance optimization, and AI integration.",
   keywords: ["Full Stack Engineer", "React", "TypeScript", "Node.js", "Software Engineer", "Web Developer", "Tanweer Anwar"],
   authors: [{ name: "Md Tanweer Anwar" }],
   openGraph: {

@@ -7,7 +7,7 @@ export const personalInfo = {
   phone: "+91 7979099373",
   linkedin: "https://www.linkedin.com/in/tanweer919/",
   github: "https://github.com/tanweer919",
-  summary: `Software engineer with over 4 years of experience building scalable, high-performance web applications using React and TypeScript. I have a strong background in designing modular frontend architectures and improving user experience for applications serving tens of thousands of users. My work includes a focus on performance optimization, resulting in significant load time reductions, and I have hands-on experience integrating AI models into user-facing features.`,
+  summary: `Software engineer with over 4 years of experience building scalable, high-performance mobile and web applications using Flutter, React and TypeScript. I have a strong background in designing modular frontend architectures and improving user experience for applications serving tens of thousands of users. My work includes a focus on performance optimization, resulting in significant load time reductions, and I have hands-on experience integrating AI models into user-facing features.`,
 };
 
 export const stats = [
