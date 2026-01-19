@@ -94,7 +94,7 @@ export const projects = [
     description:
       "DeFi Portfolio Management — A web-based decentralized finance tracker with a complex UI for monitoring real-time asset data. Integrates with 1inch APIs to display token values, swap options, and transaction history.",
     tech: ["React", "Web3", "1inch API", "TypeScript"],
-    featured: true,
+    featured: false,
     demoUrl: "https://defi-valult-pro.vercel.app/",
   },
   {
